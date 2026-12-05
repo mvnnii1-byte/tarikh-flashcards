@@ -1,9 +1,73 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>فلاش كاردز التاريخ</title><style>*{box-sizing:border-box}body{font-family:system-ui,'Segoe UI',Tahoma,Arial,sans-serif;background:#f4f6fb;margin:0;color:#1d2433}
-.w{max-width:680px;margin:0 auto;padding:16px}h1{font-size:1.4rem;margin:8px 0 4px}a{color:#2456d6;text-decoration:none}
-.sub{color:#5a6477;margin-bottom:16px}.item{display:block;background:#fff;border-radius:12px;padding:14px 16px;margin:10px 0;box-shadow:0 1px 3px #0001;color:inherit}
-.item b{display:block}.item span{color:#5a6477;font-size:.9rem}
-.card{background:#fff;border-radius:16px;min-height:260px;padding:24px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:1.25rem;line-height:1.9;cursor:pointer;box-shadow:0 2px 8px #0002;margin:14px 0;user-select:none}
-.card.back{background:#eaf3ff;border:2px solid #2456d6}.lbl{font-size:.8rem;color:#5a6477;text-align:center}
-.bar{height:8px;background:#dde3f0;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:#2456d6;width:0}
-.row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}button{font:inherit;padding:10px 18px;border:0;border-radius:10px;background:#2456d6;color:#fff;cursor:pointer}
-button.g{background:#fff;color:#1d2433;box-shadow:0 1px 3px #0002}.cnt{text-align:center;margin:8px 0;color:#5a6477}</style></head><body><div class="w"><h1>فلاش كاردز التاريخ</h1><div class="sub">اضغط على البطاقة لتقلبها. السابق والتالي وخلط.</div><a class="item" href="u2l1.html"><b>الوحدة 2 – الدرس 1</b><span>سياسات الاحتلال بمصر في العصر الحديث</span></a><a class="item" href="u2l2.html"><b>الوحدة 2 – الدرس 2</b><span>صمود الشعب المصري ومقاومة الاحتلال</span></a><a class="item" href="u2l3.html"><b>الوحدة 2 – الدرس 3</b><span>ثورة 23 يوليو 1952 والتحولات الكبرى في مصر</span></a><a class="item" href="u2l4.html"><b>الوحدة 2 – الدرس 4</b><span>الهوية الوطنية في مواجهة الاستعمار الجديد</span></a><a class="item" href="u3l1.html"><b>الوحدة 3 – الدرس 1</b><span>حركات التحرر الوطني ضد الاحتلال الفرنسي والإيطالي</span></a></div></body></html>
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d0f13">
+<title>فلاش كاردز التاريخ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--ink:#0d0f13;--card:#171b22;--card2:#1d222b;--line:#2a303b;--txt:#eceef2;--dim:#9aa3b2;--acc:#d9a441;--yes:#43b581;--no:#e0685f}
+html,body{height:100%}
+body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,#1a2130 0%,rgba(26,33,48,0) 60%),radial-gradient(900px 500px at 0% 110%,#1a1712 0%,rgba(26,23,18,0) 55%),var(--ink);
+color:var(--txt);font-family:'Cairo','IBM Plex Sans Arabic','Tajawal',system-ui,'Segoe UI',Tahoma,sans-serif;display:flex;flex-direction:column;min-height:100dvh;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.hd{display:flex;align-items:center;gap:10px;padding:14px 16px 10px;max-width:720px;width:100%;margin:0 auto}
+.back{width:40px;height:40px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1;color:var(--dim);flex:0 0 auto}
+.ttl{flex:1;min-width:0}
+.ttl b{display:block;font-size:.95rem;font-weight:700}
+.ttl span{display:block;font-size:.75rem;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pos{font-size:.85rem;color:var(--acc);font-weight:700;flex:0 0 auto;background:#1c1a14;border:1px solid #3a3222;border-radius:999px;padding:6px 12px}
+.seg{display:flex;gap:8px;max-width:720px;width:100%;margin:0 auto;padding:2px 16px 10px}
+.seg a,.seg span{flex:1;text-align:center;padding:11px 8px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--dim);font-size:.86rem;font-weight:700}
+.seg .on{background:#1c1a14;border-color:var(--acc);color:var(--acc)}
+.seg .off{opacity:.45}
+main{flex:1;width:100%;max-width:720px;margin:0 auto;padding:0 16px;display:flex;flex-direction:column;min-height:0}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 40px -18px #000c;overflow:hidden;display:flex;flex-direction:column;flex:1 1 auto;min-height:0}
+.half{padding:20px;display:flex;flex-direction:column;position:relative}
+.half.q{flex:0 0 auto;border-bottom:1px solid var(--line);max-height:44vh;overflow-y:auto}
+.half.a{flex:1 1 auto;background:#141821;min-height:150px}
+.lbl{font-size:.68rem;letter-spacing:.5px;color:#6d7686;font-weight:700;margin-bottom:8px}
+.qtext{font-size:clamp(1.22rem,5vw,1.6rem);line-height:1.9;font-weight:800;color:#f8f9fb}
+.atext{font-size:clamp(1.05rem,4.2vw,1.35rem);line-height:1.95;font-weight:700;color:#e6eaf1;overflow-y:auto;flex:1 1 auto;min-height:0}
+.half.a.hid .atext{filter:blur(8px);opacity:.3;user-select:none;max-height:110px;overflow:hidden}
+.rv{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:transparent;border:0;color:var(--acc);font:inherit;font-size:.95rem;font-weight:700;cursor:pointer}
+.rv i{font-style:normal;background:#0f131a;border:1px solid var(--line);border-radius:999px;padding:10px 18px;display:inline-flex;gap:8px;align-items:center}
+.half.a:not(.hid) .rv{display:none}
+.chips{display:flex;gap:8px;margin:12px 0 0}
+.chips button{flex:1;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--dim);padding:9px 4px;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer}
+.chips button.on{border-color:var(--acc);color:var(--acc);background:#1c1a14}
+.panel{overflow:hidden;max-height:0;transition:max-height .3s ease}
+.panel.open{max-height:320px;overflow-y:auto}
+.panel .in{background:#12161d;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:10px}
+.panel h4{margin:0 0 6px;font-size:.76rem;color:var(--acc);font-weight:700}
+.panel p{margin:0;font-size:1.02rem;line-height:1.95;color:#d5dae3;font-weight:600}
+.rate{display:flex;gap:10px;margin:14px 0 0}
+.rate button{flex:1;border:0;border-radius:14px;padding:14px 8px;font:inherit;font-size:.95rem;font-weight:800;cursor:pointer;color:#0e1116}
+.rate .no{background:var(--no)}
+.rate .yes{background:var(--yes)}
+.ft{width:100%;max-width:720px;margin:0 auto;padding:12px 16px calc(16px + env(safe-area-inset-bottom))}
+.ft .go{display:block;width:100%;border:0;border-radius:16px;padding:16px;font:inherit;font-size:1.05rem;font-weight:800;background:var(--acc);color:#17140c;cursor:pointer}
+.ft .row2{display:flex;align-items:center;gap:10px;margin-top:10px}
+.ft .row2 button{flex:1;border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:12px;padding:11px;font:inherit;font-size:.85rem;font-weight:700;cursor:pointer}
+.bar{height:5px;border-radius:5px;background:#252b35;overflow:hidden;margin-top:12px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc),#f0c877);border-radius:5px;transition:width .3s}
+.hint{text-align:center;font-size:.75rem;color:#6d7686;margin:8px 0 0}
+
+.wrap{max-width:720px;width:100%;margin:0 auto;padding:18px 16px calc(20px + env(safe-area-inset-bottom))}
+h1{font-size:1.3rem;margin:6px 0 4px;font-weight:800}
+.sub{color:var(--dim);font-size:.85rem;margin-bottom:18px}
+.lesson{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:12px}
+.lt b{display:block;font-size:1rem;font-weight:800}
+.lt span{display:block;color:var(--dim);font-size:.8rem;margin-top:3px}
+.acts{display:flex;gap:8px;margin-top:12px}
+.acts a,.acts span{flex:1;text-align:center;padding:13px 8px;border-radius:14px;font-size:.9rem;font-weight:800}
+.a1{background:var(--acc);color:#17140c}
+.a2{border:1px solid var(--line);background:#12161d;color:var(--txt)}
+.a2.off{opacity:.45}
+</style></head>
+<body><div class="wrap">
+<h1>فلاش كاردز التاريخ</h1>
+<div class="sub">اختر الدرس، وبعدها اختر: فلاش كاردز للحفظ والمراجعة، أو الأسئلة المقالية بالإجابة النموذجية.</div>
+<div class="lesson"><div class="lt"><b>الوحدة 2 · الدرس 1</b><span>سياسات الاحتلال بمصر في العصر الحديث</span></div><div class="acts"><a class="a1" href="u2l1.html">فلاش كاردز</a><a class="a2" href="u2l1-essay.html">أسئلة مقالية</a></div></div><div class="lesson"><div class="lt"><b>الوحدة 2 · الدرس 2</b><span>صمود الشعب المصري ومقاومة الاحتلال</span></div><div class="acts"><a class="a1" href="u2l2.html">فلاش كاردز</a><span class="a2 off">أسئلة مقالية — قريبًا</span></div></div><div class="lesson"><div class="lt"><b>الوحدة 2 · الدرس 3</b><span>ثورة 23 يوليو 1952 والتحولات الكبرى في مصر</span></div><div class="acts"><a class="a1" href="u2l3.html">فلاش كاردز</a><span class="a2 off">أسئلة مقالية — قريبًا</span></div></div><div class="lesson"><div class="lt"><b>الوحدة 2 · الدرس 4</b><span>الهوية الوطنية في مواجهة الاستعمار الجديد</span></div><div class="acts"><a class="a1" href="u2l4.html">فلاش كاردز</a><span class="a2 off">أسئلة مقالية — قريبًا</span></div></div><div class="lesson"><div class="lt"><b>الوحدة 3 · الدرس 1</b><span>حركات التحرر الوطني ضد الاحتلال الفرنسي والإيطالي</span></div><div class="acts"><a class="a1" href="u3l1.html">فلاش كاردز</a><span class="a2 off">أسئلة مقالية — قريبًا</span></div></div>
+</div></body></html>
