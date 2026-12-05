@@ -130,7 +130,7 @@ function paint(){
   ahalf.classList.add('hid');
   panel.classList.remove('open');
   document.querySelectorAll('.pills button').forEach(b=>b.classList.remove('on'));
-  $('cnt').textContent=(pos+1)+' من '+deck.length;
+  $('cnt').textContent=(pos+1)+' / '+deck.length;
   $('bar').style.width=(deck.length? (known.size/ALL.length*100):0)+'%';
   $('known').textContent=known.size?('عرفت '+known.size+' من '+ALL.length):'';
   window.scrollTo({top:0});
