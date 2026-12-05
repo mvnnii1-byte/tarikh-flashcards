@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d0f13">
+<title>الوحدة 2 · تدريب شهري — أسئلة مقالية — من التدريب الشهري للوحدة في كتيب التقييمات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--ink:#0d0f13;--card:#171b22;--card2:#1d222b;--line:#2a303b;--txt:#eceef2;--dim:#9aa3b2;--acc:#d9a441;--yes:#43b581;--no:#e0685f}
+html,body{height:100%}
+body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,#1a2130 0%,rgba(26,33,48,0) 60%),radial-gradient(900px 500px at 0% 110%,#1a1712 0%,rgba(26,23,18,0) 55%),var(--ink);
+color:var(--txt);font-family:'Cairo','IBM Plex Sans Arabic','Tajawal',system-ui,'Segoe UI',Tahoma,sans-serif;display:flex;flex-direction:column;min-height:100dvh;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.hd{display:flex;align-items:center;gap:10px;padding:14px 16px 10px;max-width:720px;width:100%;margin:0 auto}
+.back{width:40px;height:40px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1;color:var(--dim);flex:0 0 auto}
+.ttl{flex:1;min-width:0}
+.ttl b{display:block;font-size:.95rem;font-weight:700}
+.ttl span{display:block;font-size:.75rem;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pos{font-size:.85rem;color:var(--acc);font-weight:700;flex:0 0 auto;background:#1c1a14;border:1px solid #3a3222;border-radius:999px;padding:6px 12px}
+.seg{display:flex;gap:8px;max-width:720px;width:100%;margin:0 auto;padding:2px 16px 10px}
+.seg a,.seg span{flex:1;text-align:center;padding:11px 8px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--dim);font-size:.86rem;font-weight:700}
+.seg .on{background:#1c1a14;border-color:var(--acc);color:var(--acc)}
+.seg .off{opacity:.45}
+main{flex:1;width:100%;max-width:720px;margin:0 auto;padding:0 16px;display:flex;flex-direction:column;min-height:0}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 40px -18px #000c;overflow:hidden;display:flex;flex-direction:column;flex:1 1 auto;min-height:0}
+.half{padding:20px;display:flex;flex-direction:column;position:relative}
+.half.q{flex:0 0 auto;border-bottom:1px solid var(--line);max-height:44vh;overflow-y:auto}
+.half.a{flex:1 1 auto;background:#141821;min-height:150px}
+.lbl{font-size:.68rem;letter-spacing:.5px;color:#6d7686;font-weight:700;margin-bottom:8px}
+.qtext{font-size:clamp(1.22rem,5vw,1.6rem);line-height:1.9;font-weight:800;color:#f8f9fb}
+.atext{font-size:clamp(1.05rem,4.2vw,1.35rem);line-height:1.95;font-weight:700;color:#e6eaf1;overflow-y:auto;flex:1 1 auto;min-height:0}
+.half.a.hid .atext{filter:blur(8px);opacity:.3;user-select:none;max-height:110px;overflow:hidden}
+.rv{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:transparent;border:0;color:var(--acc);font:inherit;font-size:.95rem;font-weight:700;cursor:pointer}
+.rv i{font-style:normal;background:#0f131a;border:1px solid var(--line);border-radius:999px;padding:10px 18px;display:inline-flex;gap:8px;align-items:center}
+.half.a:not(.hid) .rv{display:none}
+.chips{display:flex;gap:8px;margin:12px 0 0}
+.chips button{flex:1;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--dim);padding:9px 4px;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer}
+.chips button.on{border-color:var(--acc);color:var(--acc);background:#1c1a14}
+.panel{overflow:hidden;max-height:0;transition:max-height .3s ease}
+.panel.open{max-height:320px;overflow-y:auto}
+.panel .in{background:#12161d;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:10px}
+.panel h4{margin:0 0 6px;font-size:.76rem;color:var(--acc);font-weight:700}
+.panel p{margin:0;font-size:1.02rem;line-height:1.95;color:#d5dae3;font-weight:600}
+.rate{display:flex;gap:10px;margin:14px 0 0}
+.rate button{flex:1;border:0;border-radius:14px;padding:14px 8px;font:inherit;font-size:.95rem;font-weight:800;cursor:pointer;color:#0e1116}
+.rate .no{background:var(--no)}
+.rate .yes{background:var(--yes)}
+.ft{width:100%;max-width:720px;margin:0 auto;padding:12px 16px calc(16px + env(safe-area-inset-bottom))}
+.ft .go{display:block;width:100%;border:0;border-radius:16px;padding:16px;font:inherit;font-size:1.05rem;font-weight:800;background:var(--acc);color:#17140c;cursor:pointer}
+.ft .row2{display:flex;align-items:center;gap:10px;margin-top:10px}
+.ft .row2 button{flex:1;border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:12px;padding:11px;font:inherit;font-size:.85rem;font-weight:700;cursor:pointer}
+.bar{height:5px;border-radius:5px;background:#252b35;overflow:hidden;margin-top:12px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc),#f0c877);border-radius:5px;transition:width .3s}
+.hint{text-align:center;font-size:.75rem;color:#6d7686;margin:8px 0 0}
+</style></head>
+<body>
+<header class="hd">
+ <a class="back" href="index.html" aria-label="رجوع">›</a>
+ <div class="ttl"><b>الوحدة 2 · تدريب شهري</b><span>أسئلة مقالية — من التدريب الشهري للوحدة في كتيب التقييمات</span></div>
+ <div class="pos" id="pos">—</div>
+</header>
+<nav class="seg"><a class="on" href="u2-tadrib.html">أسئلة مقالية</a></nav>
+<main>
+ <section class="card" id="card">
+  <div class="half q"><div class="lbl">السؤال</div><div class="qtext" id="q"></div></div>
+  <div class="half a hid" id="ahalf">
+   <div class="lbl" id="albl">الإجابة</div>
+   <div class="atext" id="a"></div>
+   <button class="rv" id="rv"><i>اضغط لكشف الإجابة</i></button>
+  </div>
+ </section>
+
+ <div class="rate">
+  <button class="no" id="no">مش عارفها</button>
+  <button class="yes" id="yes">عرفتها</button>
+ </div>
+</main>
+<footer class="ft">
+ <button class="go" id="next">التالي ›</button>
+ <div class="row2">
+  <button id="prev">‹ السابق</button>
+  <button id="shuf">خلط</button>
+ </div>
+ <div class="bar"><i id="bar"></i></div>
+ <div class="hint" id="hint"></div>
+</footer>
+<script>
+const ALL=[["دلل على صحة أو خطأ العبارة: «تقتصر حروب الجيل الرابع على المواجهات العسكرية المسلحة بين الجيوش النظامية».", "عبارة خطأ. الدليل: حروب الجيل الرابع هي نمط من الحروب يعتمد على وسائل غير تقليدية لإضعاف الدولة، مثل نشر الشائعات والحرب الإعلامية والهجمات الإلكترونية، وذلك من دون مواجهة عسكرية مباشرة."], ["دلل على صحة أو خطأ العبارة: «مثّل سعد زغلول نقطة تحول كبرى في مسار الحركة الوطنية المصرية».", "عبارة صحيحة. الدليل: لأنه حوّل الأفكار المتراكمة إلى حركة شعبية شاملة منظمة، وأدرك أن الاستقلال قضية أمة بأكملها، فوسّع قاعدة المشاركة وأسهم في تأسيس حزب الوفد واعتمد أساليب كالتفاوض والتعبئة الجماهيرية."], ["بم تفسر: تُعد فئة الشباب الأكثر استهدافًا من حروب الجيل الرابع؟", "لما تمتلكه من طاقة وقدرة على التأثير المجتمعي، وباعتبارها الفئة التي ستقود المجتمع في المستقبل. وتعتمد هذه الحروب على إصابتهم بالإحباط بهدف التأثير في تماسك المجتمع وتحويل طاقتهم إلى أدوات هدم أو صراع داخلي."], ["بم تفسر: كان النظام السياسي قبل ثورة يوليو يعاني أزمة حقيقية؟", "بسبب خضوع النظام لسلطة القصر الملكي والاحتلال البريطاني، مما قيّد المؤسسات الدستورية؛ وشملت الأزمة: ضعف الأداء الحزبي، وتزوير الانتخابات، وسيطرة أحزاب الأقلية، وتجاهل الدستور، وفشل المفاوضات مع بريطانيا، مما أدى إلى عجز النظام عن تحقيق الاستقلال وفقدان ثقة الشعب."], ["بم تفسر: كانت هزيمة 1948م نقطة تحول في الحياة السياسية المصرية؟", "لأنها كشفت عن هشاشة الدولة وضعف بنيتها، وظهر عدم جاهزية الجيش بسبب ضعف التسليح والقيادة. وانعكست الهزيمة نفسيًا على الضباط فتحوّل الإحباط إلى وعي سياسي بضرورة تغيير النظام من جذوره، مما أسهم في تشكيل حركة الضباط الأحرار."], ["قارن بين: دور المؤسسات التعليمية والدينية ودور الإعلام الوطني في بناء الوعي وحماية الهوية.", "المؤسسات التعليمية والدينية (الأزهر والكنيسة): تحصين الشباب ضد الأفكار المتطرفة، وتقديم خطاب ديني وسطي معتدل يعزز التسامح، وترسيخ الوعي التاريخي بعمق الحضارة المصرية وتنوعها. الإعلام الوطني: بناء إدراك متوازن للواقع، ومواجهة الشائعات فور ظهورها، وتقديم رواية موضوعية تعكس التحديات والإنجازات، وإبراز القدوات الحقيقية من العلماء والشباب لتحفيز المشاركة المجتمعية."], ["قارن بين: سياسات الحملة الفرنسية وسياسات الاحتلال البريطاني في مصر.", "سياسات الحملة الفرنسية: اعتمدت على سياسة «التقرب» (منشور نابليون، احترام الإسلام، إشراك الأعيان في الدواوين) وسياسة «القمع» (قمع الثورات ومصادرة الأموال)، كما اعتمدت على دراسة مصر علميًا (المجمع العلمي، حجر رشيد) والاهتمام بالطباعة. سياسات الاحتلال البريطاني: اعتمدت على السيطرة السياسية (تحويل الخديوي إلى سلطة شكلية)، وتفكيك القوة العسكرية المصرية، والسيطرة على القضاء (المحاكم المختلطة)، والسيطرة الاقتصادية (زراعة القطن وإضعاف الصناعة)، والسيطرة على التعليم (تقليصه لخدمة تخريج الموظفين)."], ["قارن بين: حادث 4 فبراير 1942م وهزيمة فلسطين 1948م من حيث أثر كل منهما.", "أثر حادث 4 فبراير 1942م: تأثر الضباط الوطنيون بالحادث (الذي مثل اعتداءً على السيادة المصرية وإهانة للملك)، مما دفعهم للتفكير بالقيام بالثورة. أثر هزيمة 1948م: انعكست نفسيًا على الضباط وشعروا بالمهانة نتيجة فساد لم يرتكبوه، فتحوّل إحباطهم إلى وعي سياسي بضرورة اجتثاث الفساد وتغيير النظام، وأسهمت في تشكيل حركة الضباط الأحرار بقيادة جمال عبد الناصر."], ["ماذا يحدث إذا: غاب دور الإعلام الوطني؟", "لانتشرت الشائعات والمعلومات المضللة، وغاب الإدراك المتوازن للواقع، وتم تضخيم السلبيات ونشر الإحباط بين المواطنين، وغابت النماذج والقدوات الحقيقية، مما يسهّل نجاح الاستعمار الجديد وحروب الجيل الرابع في استهداف العقول وزعزعة استقرار المجتمع."], ["ماذا يحدث إذا: أبقت بريطانيا على الجيش المصري عقب احتلالها لمصر عام 1882م؟", "لظل الجيش المصري يمثل تهديدًا مباشرًا للوجود البريطاني، ولظهرت قوة عسكرية قادرة على قيادة حركة مقاومة وطنية ضد الاحتلال لمنعه من إحكام السيطرة على موارد الدولة."], ["ما النتائج المترتبة على: تطور أدوات النضال خلال ثورة 1919 من الخطاب إلى الفعل الجماهيري المنظم؟", "نتج عن ذلك إعلان تصريح 28 فبراير 1922م، وإصدار دستور 1923م، ومشاركة الشعب في الحياة السياسية، وزيادة الوعي السياسي، والتمهيد لمراحل النضال الأكثر نضجًا."], ["ما النتائج المترتبة على: إصدار تصريح 28 فبراير 1922م كأحد مخرجات ثورة 1919م؟", "الاعتراف بأن مصر دولة مستقلة (مع وجود تحفظات)، وإصدار دستور 1923م، ومشاركة الشعب في الحياة السياسية."], ["ما العلاقة بين: الإعلام الوطني وبناء الوعي وحماية الهوية؟", "علاقة قوية، فالإعلام ليس مجرد ناقل للخبر بل فاعل أساسي في تشكيل الوعي؛ حيث يقوم ببناء إدراك متوازن، ومواجهة الشائعات والتضليل (وهي من أدوات حروب الجيل الرابع لضرب الهوية)، وتقديم رواية موضوعية، وإبراز القدوات الصالحة لتعزيز الثقة وحماية تماسك المجتمع."], ["ما العلاقة بين: المؤسسات الدستورية وثورة يوليو 1952م؟", "كان ضعف وعجز المؤسسات الدستورية وتزييف الحياة السياسية (تزوير الانتخابات، سيطرة أحزاب الأقلية، خضوعها للاحتلال والقصر الملكي) سببًا رئيسيًا في فقدان ثقة الشعب في النظام القائم، وهو ما أدى لاندلاع ثورة 23 يوليو 1952م للقضاء على هذا الفساد السياسي."], ["ما العلاقة بين: جمال الدين الأفغاني والوعي المصري؟", "لعب الأفغاني دورًا في تحويل الوعي المصري من حالة سلبية إلى موقف نضالي؛ حيث انتقل بالفكر من فهم الواقع إلى العمل السياسي المباشر، ودعا لمقاومة الاستعمار كواجب وطني وديني."], ["أي الرأيين تؤيد ولماذا؟ (الرأي الأول: التدخل العسكري المباشر هو الأخطر على السيادة المصرية في العصر الحديث. الرأي الثاني: الديون والقروض الخارجية هي الأخطر على السيادة المصرية في العصر الحديث).", "إذا أيدت الرأي الأول (التدخل العسكري): لأن التدخل العسكري البريطاني عام 1882م أدى إلى احتلال مصر فعليًا، وفقدان السيادة تمامًا، وتفكيك الجيش المصري لمنع المقاومة، والسيطرة المباشرة على الاقتصاد والتعليم والقضاء. وإذا أيدت الرأي الثاني (الديون): لأن الاستعمار الجديد يعتمد على إدخال الدول في «فخ الديون» كأداة ضغط سياسي للتحكم في القرار الوطني (كما حدث تاريخيًا بتشكيل لجان المراقبة الثنائية عام 1876م التي تحولت لتدخل فعلي في إدارة الدولة تمهيدًا للاحتلال، وكما يحدث حاليًا لتحقيق التبعية)."], ["حلل الصورة (سلاح وميكروفون وشبكة إنترنت) ثم حدد أهم أدوات حروب الجيل الرابع التي تستخدمها القوى الكبرى، موضحًا رأيك كيف نوظف تلك الأدوات للحفاظ على الهوية المصرية.", "التحليل والأدوات: تعبر الصورة عن الاعتماد على التكنولوجيا والإنترنت بدلًا من السلاح التقليدي (حروب الجيل الرابع). ومن أدواتها: المنصات الرقمية ووسائل التواصل لاستهداف العقول (الفقاعات المعلوماتية)، والإعلام المضلل ونشر الشائعات، وصناعة قيادات وهمية، وتشويه التاريخ. كيفية توظيفها لحماية الهوية: يمكن توظيف التكنولوجيا من خلال نشر الوعي الرقمي، والتحقق من الأخبار قبل نشرها، واستخدام المنصات لتعزيز القيم الأصيلة ونشر التاريخ المصري الحقيقي، وقيام الإعلام الوطني ببث رسائل موضوعية تبرز الإنجازات وتدحض الشائعات."], ["وضح جهود المرأة المصرية أثناء ثورة 1919م مدللًا بأمثلة مما درست.", "ساهمت المرأة في تحويل الحركة الوطنية إلى حراك مجتمعي شامل. ومن الأمثلة: هدى شعراوي: قادت العمل النسائي، ودعمت الحركة الوطنية، وأسهمت في نشر الوعي. صفية زغلول: ارتبط اسمها بثورة 1919م، حيث شاركت في العمل الوطني ودعمت النضال الشعبي."]];
+const MODE="essay";
+let deck=ALL.map((_,i)=>i), pos=0, known=new Set();
+const $=id=>document.getElementById(id);
+const ahalf=$('ahalf'), panel=$('panel');
+const WORD = MODE==="essay" ? "السؤال" : "الكارت";
+function paint(){
+  const c=ALL[deck[pos]]||[];
+  $('q').textContent=c[0]||'';
+  $('a').textContent=c[1]||'';
+  ahalf.classList.add('hid');
+  if(panel){panel.classList.remove('open');document.querySelectorAll('.chips button').forEach(b=>b.classList.remove('on'));}
+  $('pos').textContent=WORD+' '+(pos+1)+' من '+deck.length;
+  $('bar').style.width=(known.size/ALL.length*100)+'%';
+  $('hint').textContent=known.size?('عرفت '+known.size+' من '+ALL.length):'';
+  window.scrollTo({top:0});
+}
+function next(){pos=(pos+1)%deck.length;paint();}
+function prev(){pos=(pos-1+deck.length)%deck.length;paint();}
+$('rv').onclick=e=>{e.stopPropagation();ahalf.classList.remove('hid');};
+ahalf.onclick=()=>{ahalf.classList.toggle('hid');};
+$('next').onclick=next;$('prev').onclick=prev;
+$('yes').onclick=()=>{known.add(deck[pos]);next();};
+$('no').onclick=()=>{known.delete(deck[pos]);const c=deck.splice(pos,1)[0];deck.push(c);if(pos>=deck.length)pos=0;paint();};
+$('shuf').onclick=()=>{const cur=deck[pos];deck=deck.filter(i=>i!==cur).sort(()=>Math.random()-.5);deck.unshift(cur);pos=0;paint();};
+if(panel){
+ document.querySelectorAll('.chips button').forEach(b=>{
+  b.onclick=()=>{
+   const k=+b.dataset.k, c=ALL[deck[pos]];
+   const was=b.classList.contains('on');
+   document.querySelectorAll('.chips button').forEach(x=>x.classList.remove('on'));
+   if(was){panel.classList.remove('open');return;}
+   b.classList.add('on');
+   $('ph').textContent={2:'شرح',3:'مثال',4:'تذكّر'}[k];
+   $('pt').textContent=c[k]||'—';
+   panel.classList.add('open');
+  };
+ });
+}
+paint();
+</script>
+</body></html>
