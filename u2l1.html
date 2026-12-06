@@ -116,7 +116,7 @@ $('rv').onclick=e=>{e.stopPropagation();ahalf.classList.remove('hid');};
 ahalf.onclick=()=>{ahalf.classList.toggle('hid');};
 $('next').onclick=next;$('prev').onclick=prev;
 $('yes').onclick=()=>{known.add(deck[pos]);next();};
-$('no').onclick=()=>{known.delete(deck[pos]);const n=deck.length;const c=deck.splice(pos,1)[0];deck.push(c);pos=(pos>=n-1)?0:pos;paint();};
+$('no').onclick=()=>{known.delete(deck[pos]);next();};
 $('shuf').onclick=()=>{const cur=deck[pos];deck=deck.slice().sort(()=>Math.random()-.5);if(deck.length>1&&deck[0]===cur){const j=1+Math.floor(Math.random()*(deck.length-1));const t=deck[0];deck[0]=deck[j];deck[j]=t;}pos=0;paint();};
 if(panel){
  document.querySelectorAll('.chips button').forEach(b=>{
